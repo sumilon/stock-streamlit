@@ -1,0 +1,17 @@
+# StockLens Pro — Python dependencies
+# Install: pip install -r requirements.txt
+
+# ── Core ──────────────────────────────────────────────────────────────────────
+streamlit>=1.35.0          # Web framework
+yfinance>=0.2.40           # Yahoo Finance data (keep updated for API changes)
+pandas>=2.0.0              # DataFrame operations
+plotly>=5.20.0             # Interactive charts
+
+# ── Optional but strongly recommended ─────────────────────────────────────────
+# Bypasses Yahoo Finance rate-limiting by impersonating a browser session.
+# Without this, yfinance may return empty data in production environments.
+curl_cffi>=0.6.0
+
+# ── Indirect dependencies (pinned for reproducibility) ────────────────────────
+numpy>=1.26.0              # Required by pandas & plotly
+requests>=2.31.0           # HTTP client (yfinance dependency)
